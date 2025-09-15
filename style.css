@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family:'poppins', sans serif;
+  box-sizing: border-box;
+  color: white;
+  background-color: black;
+}
+nav ul {
+  display: flex;
+  justify-content: space-between;
+   align-items: center;
+  gap: 40px;
+  margin-right: 50px;
+}
+nav ul li {
+list-style: none;
+}
+nav ul li a{
+  text-decoration: none;
+  font-size: 22px;
+    text-underline-offset: 8px; 
+     text-decoration-thickness: 3px;
+}
+ul li a:hover{
+  color: orange;
+text-decoration: underline;
+text-decoration-style: solid;
+
+}
+.logo{
+  font-weight: bold;
+  font-family:Arial,sans-serif;
+  margin-left: 20px;
+  
+}
+
+nav{
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+}
+.container1{
+  display: flex;
+  justify-content: space-between;
+}
+.text{
+  margin-left: 20px;
+  margin-top: 200px;
+}
+img{
+  margin-right: 250px;
+}
+.hello{
+   color: orange;
+   margin-bottom: 12px;
+  
+    
+}
+.yellow{
+  color:orange;
+  font-weight: bold;
+  font-size: 26px;
+}
+.iam{
+  font-size: 26px;
+  font-weight: bold;
+}
+.fwd{
+  margin-top: 13px;
+  margin-bottom: 15px;
+   font-size: 24px;
+}
+button{
+  padding: 10px 20px;
+ border-radius: 20px;
+ margin-right: 12px;
+}
+button:hover{
+  background-color: orange;
+}
+.number{
+  color:orange;
+}
+.about{
+  display: flex;
+  justify-content: space-between;
+}
+.text2{
+  margin-top: 50px;
+}
+.text4{
+ margin-top: 33px;
+}
+.abt{
+  font-size: 27px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+.left{
+  margin-left: 46px;
+ 
+}
+.text2 p{
+  margin-bottom: 13px;
+  margin-right: 50px;
+  margin-left: -206px;
+}
+.about img{
+ margin-left: 20px;  
+}
+.about button{
+  margin-top: 27px;
+  margin-left: -206px;
+}
+.skills h3{
+text-align: center;
+margin-top: 85px;
+margin-bottom: 30px;
+font-size: 24px;
+}
+.skills  p:first-of-type{
+ text-align: center;
+ margin-top: 10px;
+ margin-bottom: 70px;
+}
+
+/* ---- Global ---- */
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* ---- Container ---- */
+.skills-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* deux colonnes */
+  gap: 30px 60px; /* espacement lignes / colonnes */
+}
+
+/* ---- Skill bloc ---- */
+.skill-label {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* ---- Progress bar ---- */
+.progress {
+  background: #222;
+  height: 10px;
+  border-radius: 8px;
+  position: relative;
+  overflow: visible;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, rgba(255,196,0,0.95), rgba(255,170,0,0.95));
+  border-radius: 8px;
+  position: relative;
+  width: 0; /* anim start */
+  animation: grow 2s ease-out forwards;
+}
+
+/* ---- Percent label ---- */
+.bar-percent {
+  position: absolute;
+  right: 0;          /* fixé à l’extrémité du remplissage */
+  top: -20px;        /* au-dessus de la barre */
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+}
+
+/* ---- Animation ---- */
+@keyframes grow {
+  from { width: 0; }
+  to   { width: var(--target-width); }
+}
+
+/* Largeurs personnalisées (via variable CSS) */
+.w90 { --target-width: 90%; }
+.w85 { --target-width: 85%; }
+.w95 { --target-width: 95%; }
+.w80 { --target-width: 80%; }
+.w70 { --target-width: 70%; }
+
+/* ---- Responsive ---- */
+@media (max-width: 680px) {
+  .skills-container {
+    grid-template-columns: 1fr; /* une colonne sur mobile */
+  }
+}
